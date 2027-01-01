@@ -1,1 +1,1 @@
-ghcr.io/ggml-org/llama.cpp:server-cuda
+makedie/proxmox_ve:9.2.21
